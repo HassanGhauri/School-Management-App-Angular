@@ -2,6 +2,7 @@ import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 
 import { Observable, tap } from 'rxjs';
+import { environment } from '../../environments/environment';
 
 export interface LoginDto {
   email: string;
@@ -21,7 +22,7 @@ export interface AuthUser {
 })
 export class AuthService {
 
-  private baseUrl = 'http://localhost:5164/sms';
+  private baseUrl = environment.apiBaseUrl;
 
   // =========================
   // LOCAL STORAGE KEYS

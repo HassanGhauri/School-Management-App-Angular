@@ -66,6 +66,15 @@ http://localhost:4200
 
 The app automatically reloads when files change.
 
+## API URLs for development and production
+
+The API base URL is selected by Angular's build configuration:
+
+- `src/environments/environment.development.ts` is used by `npm start` and points to the local backend.
+- `src/environments/environment.ts` is used by production builds. Replace its example URL with your deployed backend URL before building.
+
+Both authentication and application API requests use `environment.apiBaseUrl`. Build with `npm start` for development or `npm run build` for production. If a production bundle is opened on `localhost`, `127.0.0.1`, or `::1`, it uses the local backend URL. The production URL is included in the compiled frontend, so do not put secrets in these files. The backend must also allow the frontend's origin through CORS.
+
 ## Production build
 
 To create a production build:
@@ -101,7 +110,7 @@ SchoolManagementApp/
 
 ## Notes
 
-- The frontend expects the backend API to be running on `http://localhost:4200` for CORS and local development, depending on your configuration.
+- For local development, the frontend runs on `http://localhost:4200` and calls the backend at the URL configured in `src/environments/environment.development.ts`.
 - Authentication uses JWT tokens returned by the backend.
 - For a complete working environment, make sure the backend database and API server are also running.
 
