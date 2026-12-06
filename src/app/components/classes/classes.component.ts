@@ -15,7 +15,7 @@ import {
   ClassDto,
   ClassModel,
   Subject
-} from '../../services/appService.component';
+} from '../../services/AppService.component';
 
 import { DialogFormComponent }
 from '../../utils/dialog-form/dialog-form.component';

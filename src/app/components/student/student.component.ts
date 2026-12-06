@@ -2,7 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 
-import { AppService, User } from '../../services/appService.component';
+import { AppService, User } from '../../services/AppService.component';
 import { AttendanceCalendarComponent } from '../attendance-calendar/attendance-calendar.component';
 
 @Component({

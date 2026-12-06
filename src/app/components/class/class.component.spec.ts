@@ -3,7 +3,7 @@ import { ActivatedRoute } from '@angular/router';
 import { of } from 'rxjs';
 
 import { ClassComponent } from './class.component';
-import { AppService } from '../../services/appService.component';
+import { AppService } from '../../services/AppService.component';
 import { AuthService } from '../../services/AuthService.component';
 
 describe('ClassComponent', () => {

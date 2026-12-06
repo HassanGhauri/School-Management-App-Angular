@@ -4,7 +4,7 @@ import { ActivatedRoute } from '@angular/router';
 
 import { CardModule } from 'primeng/card';
 import { TableModule } from 'primeng/table';
-import { AppService, AttendanceStatus, ClassAttendance, ClassDto } from '../../services/appService.component';
+import { AppService, AttendanceStatus, ClassAttendance, ClassDto } from '../../services/AppService.component';
 import { AuthService } from '../../services/AuthService.component';
 
 @Component({

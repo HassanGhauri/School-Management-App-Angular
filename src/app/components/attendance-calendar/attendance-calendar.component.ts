@@ -1,7 +1,7 @@
 import { Component, Input, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
-import { AppService, StudentAttendance } from '../../services/appService.component';
+import { AppService, StudentAttendance } from '../../services/AppService.component';
 
 interface AttendanceCalendarCell {
   date: Date | null;

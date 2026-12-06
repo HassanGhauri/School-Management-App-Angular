@@ -9,7 +9,7 @@ import { TooltipModule } from 'primeng/tooltip';
 import {
   AppService,
   User
-} from '../../services/appService.component';
+} from '../../services/AppService.component';
 
 import { DialogFormComponent } from '../../utils/dialog-form/dialog-form.component';
 

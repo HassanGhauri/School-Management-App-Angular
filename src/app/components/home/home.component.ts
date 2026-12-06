@@ -7,7 +7,7 @@ import {
   AppService,
   User,
   ClassDto
-} from '../../services/appService.component';
+} from '../../services/AppService.component';
 import { Router, RouterOutlet } from '@angular/router';
 import { Button } from "primeng/button";
 import { AttendanceCalendarComponent } from '../attendance-calendar/attendance-calendar.component';
