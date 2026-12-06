@@ -7,5 +7,5 @@ export const environment = {
   production: true,
   apiBaseUrl: isRunningOnLocalHost
     ? localApiBaseUrl
-    : 'https://your-production-api.example/sms',
+    : 'https://schoolmanagementsystem-asp-net.onrender.com/sms',
 };
